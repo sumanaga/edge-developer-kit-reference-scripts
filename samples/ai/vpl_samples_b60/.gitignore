@@ -1,0 +1,17 @@
+# Copyright (C) 2026 Intel Corporation
+# SPDX-License-Identifier: Apache-2.0
+
+# Third-party models are fetched locally and must not be committed.
+*.tar.gz
+assets/yolov11/
+assets/fast-reid/
+.model_cache/
+.venv-models/
+__pycache__/
+multi_dec_infer_enc/build/
+multi_dec_infer_enc/cache_dir/
+multi_dec_infer_enc/jpg/
+multi_dec_infer_enc/multi_dec_infer_enc
+multi_dec_infer_enc/input.txt
+tools/query_device/build/
+scripts/live555-*

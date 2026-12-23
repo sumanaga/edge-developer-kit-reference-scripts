@@ -1,0 +1,12 @@
+# Copyright (C) 2026 Intel Corporation
+# SPDX-License-Identifier: Apache-2.0
+
+# Third-party models are fetched locally and must not be committed.
+*.tar.gz
+yolov11/
+fast-reid/
+.model_cache/
+.venv-models/
+multi_dec_infer_enc/build/
+multi_dec_infer_enc/multi_dec_infer_enc
+multi_dec_infer_enc/enc_*.h265

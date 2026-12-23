@@ -1,0 +1,2 @@
+rtsp://<camera-ip>:<port>/<stream-path>
+rtsp://<camera-ip>:<port>/<stream-path>
