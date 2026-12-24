@@ -64,11 +64,11 @@ sudo apt install openvino-2025.4.0 -y
 > **Note:** If the download fails during installation due to network issues, refer to other installation methods on the
 > [OpenVINO official website](https://docs.openvino.ai/2025/get-started/install-openvino/install-openvino-archive-linux.html).
 
-### 3.5 Install OpenCL GPU Runtime
+### 3.5 Install OpenCL and OpenCV Dependencies
 
 ```bash
 sudo apt update
-sudo apt install ocl-icd-opencl-dev opencl-headers -y
+sudo apt install ocl-icd-opencl-dev opencl-headers libopencv-dev -y
 ```
 
 ### 3.6 Sample Code
